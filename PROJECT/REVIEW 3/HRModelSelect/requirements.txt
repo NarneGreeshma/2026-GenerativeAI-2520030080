@@ -1,0 +1,13 @@
+streamlit
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+pandas
+numpy
+matplotlib
+plotly
+PyPDF2
+pdfplumber
+safetensors
