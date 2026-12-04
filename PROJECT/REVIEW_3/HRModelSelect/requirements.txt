@@ -12,3 +12,4 @@ plotly
 PyPDF2
 pdfplumber
 safetensors
+PyMuPDF
